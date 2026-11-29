@@ -1,17 +1,16 @@
 # Small business AI prompt templates
 
-Free, copy-and-paste prompts for everyday small business paperwork. Fill in the [brackets], paste into ChatGPT, and read the result before you send it. Written for ChatGPT. Not tested on other assistants.
-
-Made by Kodopop: practical tech, made simple. https://www.youtube.com/channel/UCt3sV84fvJM2CmGGDDDb85g Free sample of two fuller setups (Quote Writer + Complaint Reply): https://thekodopop.gumroad.com/l/free-sample
+Free, copy-and-paste prompts for everyday small business paperwork. Fill in the [brackets], paste into ChatGPT, and read the result before you send it.
 
 ## What is in here
 
 - `invoices.md`: create an invoice, email it, and send a polite payment reminder
 - `quotes.md`: write a professional quote and a short email to send with it
+- `quote-follow-up.md`: three short follow-up messages for a quote that got no reply
 - `review-replies.md`: write a short public reply to a customer review, with one next step and a check list
 - `late-payment-reminders.md`: three polite reminders for an overdue invoice, from friendly to firm
 
-## Rules we follow
+## Rules to follow
 
 1. Read every number out loud and check the total adds up.
 2. Never paste a client's bank details or private information into an AI tool.
@@ -19,6 +18,6 @@ Made by Kodopop: practical tech, made simple. https://www.youtube.com/channel/UC
 4. These are writing aids, not legal, tax or accounting advice.
 5. Written with AI assistance. Check everything before you use it.
 
-## License
+## Use
 
-Free to copy and use for your own business.
+These are plain prompt templates, shared as they are.
