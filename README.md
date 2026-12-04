@@ -29,4 +29,4 @@ Try a free sample first: [2 setups for small business, Quote Writer and Complain
 
 Want the full set? [Role Pack for Small Agencies](https://thekodopop.gumroad.com/l/sqizxz?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo)
 
-YouTube: https://www.youtube.com/@thekodopop?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo
+[YouTube channel](https://www.youtube.com/@thekodopop?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo)
