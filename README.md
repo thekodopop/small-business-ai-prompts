@@ -24,3 +24,5 @@ These are plain prompt templates, shared as they are.
 
 
 Want the full set? [Role Pack for Small Agencies](https://thekodopop.gumroad.com/l/sqizxz?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo)
+
+YouTube: https://www.youtube.com/@thekodopop
