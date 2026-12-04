@@ -1,6 +1,6 @@
 # Late payment reminders
 
-Three short reminders for an overdue invoice, from first to last. Fill in the [brackets], paste into ChatGPT, and read the result before you send it. Not tested.
+Three short reminders for an overdue invoice, from first to last. Fill in the [brackets], paste into your AI tool, and read the result before you send it.
 
 ## Prompt 1: first reminder
 
@@ -45,6 +45,6 @@ Under 120 words.
 
 These are writing aids, not legal, tax or accounting advice. Late fees and interest depend on your contract and local rules.
 
-Not tested. Results vary.
+Test note (4 December 2026): each prompt was run once on fictional sample invoice data (customer Dana, invoice 1042, 450 USD, due 12 November 2026) with an AI assistant that is not ChatGPT. All three replies stayed under the word limit and added no fees, dates or threats that were not in the input. One run each, so results will vary with your tool and your details.
 
 Written with AI assistance.
