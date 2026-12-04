@@ -2,6 +2,8 @@
 
 Free, copy-and-paste prompts for everyday small business paperwork. Fill in the [brackets], paste into ChatGPT, and read the result before you send it.
 
+**The problem:** when you ask an AI to write a client email, it often invents fees, dates or promises you never gave it. These templates tell the AI to use only the facts you provide, so the draft stays accurate.
+
 ## What is in here
 
 - `invoices.md`: create an invoice, email it, and send a polite payment reminder
@@ -22,6 +24,8 @@ Free, copy-and-paste prompts for everyday small business paperwork. Fill in the 
 
 These are plain prompt templates, shared as they are.
 
+
+Try a free sample first: [2 setups for small business, Quote Writer and Complaint Reply](https://thekodopop.gumroad.com/l/free-sample?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo)
 
 Want the full set? [Role Pack for Small Agencies](https://thekodopop.gumroad.com/l/sqizxz?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo)
 
