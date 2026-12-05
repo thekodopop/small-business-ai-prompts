@@ -1,3 +1,5 @@
+[Free sample: 2 ready setups as a PDF](https://thekodopop.gumroad.com/l/free-sample?utm_source=github&utm_medium=file&utm_campaign=free-sample&utm_content=quotes)
+
 # Quote prompts
 
 ## 1. Write the quote
