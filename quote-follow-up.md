@@ -1,3 +1,5 @@
+[Free sample: 2 ready setups as a PDF](https://thekodopop.gumroad.com/l/free-sample?utm_source=github&utm_medium=file&utm_campaign=free-sample&utm_content=quote-follow-up)
+
 # Quote follow-up
 
 Three short messages for a customer who got your quote and has not answered. Fill in the [brackets], paste into ChatGPT, and read the result before you send it.
