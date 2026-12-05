@@ -25,7 +25,7 @@ Free, copy-and-paste prompts for everyday small business paperwork. Fill in the 
 These are plain prompt templates, shared as they are.
 
 
-Try a free sample first: [2 setups for small business, Quote Writer and Complaint Reply](https://thekodopop.gumroad.com/l/free-sample?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo)
+Try a free sample first: [2 setups for small business, Quote Writer and Complaint Reply](https://thekodopop.gumroad.com/l/free-sample?utm_source=github&utm_medium=readme&utm_campaign=free-sample&utm_content=readme)
 
 Want the full set? [Role Pack for Small Agencies](https://thekodopop.gumroad.com/l/sqizxz?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo)
 
