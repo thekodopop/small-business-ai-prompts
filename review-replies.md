@@ -1,3 +1,5 @@
+[Free sample: 2 ready setups as a PDF](https://thekodopop.gumroad.com/l/free-sample?utm_source=github&utm_medium=file&utm_campaign=free-sample&utm_content=review-replies)
+
 # Reply to an online review
 
 Paste this into ChatGPT. Not tested. Fill in the [brackets]. Read the reply before you post it.
