@@ -1,3 +1,5 @@
+[Free sample: 2 ready setups as a PDF](https://thekodopop.gumroad.com/l/free-sample?utm_source=github&utm_medium=file&utm_campaign=free-sample&utm_content=late-payment-reminders)
+
 # Late payment reminders
 
 Three short reminders for an overdue invoice, from first to last. Fill in the [brackets], paste into your AI tool, and read the result before you send it.
