@@ -28,5 +28,7 @@ These are plain prompt templates, shared as they are.
 Try a free sample first: [2 setups for small business, Quote Writer and Complaint Reply](https://thekodopop.gumroad.com/l/free-sample?utm_source=github&utm_medium=readme&utm_campaign=free-sample&utm_content=readme)
 
 Want the full set? [Role Pack for Small Agencies](https://thekodopop.gumroad.com/l/sqizxz?utm_source=github&utm_medium=readme&utm_campaign=role-pack-agencies&utm_content=readme)
+The full pack, 10 setups for ChatGPT: [Small Business AI Skills Pack](https://thekodopop.gumroad.com/l/ai-skills-pack?utm_source=github&utm_medium=readme&utm_campaign=ai-skills-pack&utm_content=readme)
+
 
 [YouTube channel](https://www.youtube.com/@thekodopop?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo)
